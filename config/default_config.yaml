@@ -1,0 +1,243 @@
+profile:
+  personal_info:
+    first_name: Walter
+    last_name: 'McCain III '
+    email: param2002@outlook.com
+    phone: '3038981341'
+    address_line1: 6438 N Leavitt St. Unit 1S
+    city: Chicago
+    state: IL
+    zip_code: ''
+    country: United States
+    linkedin_url: ' https://linkedin.com/in/waltermccainiii'
+    github_url: https://github.com/mccainwa
+    portfolio_url: ''
+    other_url: https://flowfixlabs.com
+    work_authorized: 'Yes'
+    visa_status: Citizen
+    application_email: param2002@outlook.com
+    application_password: Regisj12377$
+  experience:
+  - title: Founder & Automation Engineer
+    company: FlowFix Labs
+    location: Chicago, IL
+    start_date: 07/2025
+    end_date: Present
+    current_job: true
+    description: 'Developed automation and AI-driven solutions for small businesses,
+      reducing repetitive tasks and streamlining operations.
+
+      Built Google Workspace and Google Cloud pipelines with Apps Script, API integrations,
+      and Dockerized Python workflows.
+
+      Implemented AI-powered reporting and customer engagement tools that improved
+      response times and lead conversion.
+
+      Designed end-to-end ETL pipelines and containerized solutions, ensuring scalability
+      and reproducibility.
+
+      '
+  - title: 'Research Assistant & Data Scientist '
+    company: Loyola University Chicago, Stritch School of Medicine – Dr. Miller’s
+      Lab
+    location: Maywood, IL
+    start_date: 02/2023
+    end_date: Present
+    current_job: true
+    description: 'Built machine learning pipelines (VAE, RNN, LSTM in Python) for
+      protein mutation prediction, integrating molecular docking and dynamics outputs.
+
+      Authored reproducible genomics and proteomics scripts in Python and R with logging
+      and visualization, enabling reuse by 10+ collaborators.
+
+      Deployed HPC and AWS EC2 workloads, parallelizing jobs and achieving 70% reduction
+      in runtimes.
+
+      Mentored 15+ interns and junior researchers on ML workflows, Python programming,
+      and HPC job optimization.
+
+      '
+  - title: Instructor & Center Manager
+    company: 'Kumon '
+    location: Colorado - Remote
+    start_date: 10/2015
+    end_date: Present
+    current_job: true
+    description: 'Directed instruction and operations for a center serving 200+ families,
+      managed payroll, scheduling, and communications.
+
+      Automated student reporting with Python and Google Apps Script, reducing weekly
+      reporting time by 50%.
+
+      Implemented workflow automation and digital tools to support scalability and
+      staff efficiency.
+
+      '
+  education:
+  - school: Loyola University Chicago
+    degree: Bachelor of Science
+    field: Bioinformatics
+    start_year: '2020'
+    end_year: '2024'
+    gpa: ''
+    achievements: 'Coursework: Machine Learning, Cloud Computing, Biostatistics, Database
+      Systems, Computational Biology
+
+      Presented research at St. Albert’s Day Symposium
+
+      '
+  skills:
+    technical_skills:
+    - Machine Learning
+    - Bioinformatics
+    - Programming
+    - Cloud Platforms
+    - Tools
+    - Data Visualization
+    - Automation
+    soft_skills:
+    - Communication
+    - Teamwork
+    certifications:
+    - AWS Certified Cloud Practitioner
+    - AWS Machine Learning – Associate (in progress)
+    - Google Cloud Data Engineer (Coursera)
+    - Microsoft Power Platform & Business Analyst
+    languages:
+    - English
+  preferences:
+    salary_min: 0
+    notice_period: Immediate
+    remote_preference: No Preference
+    willing_to_relocate: 'Yes'
+    travel_willingness: 75%+
+    start_date: Immediate
+    cover_letter_template: ''
+  last_updated: '2025-09-11T17:50:20.880094+00:00'
+  completion_status: 1.0
+preferences:
+  work_modes:
+  - Remote
+  - Hybrid
+  - Onsite
+  locations:
+  - Remote
+  - Chicago, IL
+  roles:
+  - Bioinformatics Scientist
+  - Bioinformatics Data Scientist
+  - Machine Learning Engineer
+  - Data Scientist
+  - Cloud/ML Engineer
+  - AI Product Manager
+  keywords_required:
+  - Python
+  - SQL
+  - AWS
+  keywords_nice:
+  - R
+  - Docker
+  - Genomics
+  - Proteomics
+  - ETL
+  - HPC
+  - GCP
+  - Snowflake
+  - FastAPI
+  - Airflow
+  - LLM
+  - NLP
+  - Cloud Computing
+  - Automation
+  - Power BI
+  max_apply_batch: 5
+  apply_threshold: 1.0
+  mode_keywords:
+    remote:
+    - remote
+    - work from home
+    - distributed
+    hybrid:
+    - hybrid
+    onsite:
+    - on site
+    - onsite
+    - in-person
+    - on-site
+  keywords_exclude:
+  - TS/SCI
+  - Top Secret
+  role_synonyms:
+    Bioinformatics Scientist:
+    - Bioinformatics
+    - Computational Biologist
+    - Bioinformatics Engineer
+    Data Scientist:
+    - Data Science
+    - Machine Learning
+    - ML
+    Machine Learning Engineer:
+    - ML Engineer
+    - AI Engineer
+    - Applied Scientist
+ai:
+  provider: ollama
+  model: llama3:latest
+  openai_api_key_env: OPENAI_API_KEY
+docs:
+  output_dir: data/docs
+  resume_current: data/resume/WMIII_Resume.pdf
+apply:
+  whitelist_domains:
+  - boards.greenhouse.io
+  - jobs.lever.co
+  - jobs.ashbyhq.com
+  - apply.workable.com
+  - myworkdayjobs.com
+  - workdayjobs.com
+  - smartrecruiters.com
+  - icims.com
+  - bamboohr.com
+  - recruitee.com
+  - jobvite.com
+  - successfactors.com
+  - oraclecloud.com
+  - taleo.net
+  - eightfold.ai
+  pause_before_submit: true
+  keep_login_state_path: data/state/chromium_state.json
+inbox:
+  enabled: true
+  provider: gmail_api
+  days_back: 14
+  from_filters:
+  - donotreply@match.indeed.com
+  - jobalerts-noreply@linkedin.com
+  subject_filters:
+  - job alert
+  - jobs for you
+  - new jobs
+  - matching jobs
+discovery:
+  sources_enabled:
+  - jsonld
+  - sitemaps
+  - greenhouse
+  - ashby
+  - rss
+  - lever
+  - workable
+  - google_cse
+  use_google_cse: true
+  google_cse_cx_env: GOOGLE_CSE_CX
+  google_cse_key_env: GOOGLE_CSE_API_KEY
+  use_usajobs_api: false
+  max_results_total: 300
+  per_host_cap: 60
+  min_result_goal: 80
+  days_back: 45
+  cse_daily_cap: 120
+  cse_cooldown_until_midnight: true
+  cse_queries_per_run: 20
+  cse_pages_per_query: 2
+  cse_cache_days: 7

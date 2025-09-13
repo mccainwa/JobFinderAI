@@ -1,0 +1,194 @@
+profile:
+  personal_info:
+    first_name: John
+    last_name: Doe
+    email: your.email@example.com
+    phone: '1234567890'
+    address_line1: 123 Main Street
+    city: Your City
+    state: Your State
+    zip_code: '12345'
+    country: United States
+    linkedin_url: https://linkedin.com/in/yourprofile
+    github_url: https://github.com/yourusername
+    portfolio_url: https://yourportfolio.com
+    other_url: ''
+    work_authorized: 'Yes'
+    visa_status: Citizen
+    application_email: your.email@example.com
+    application_password: YourSecurePassword123
+  experience:
+  - title: Software Engineer
+    company: Your Company
+    location: Your City, State
+    start_date: 01/2022
+    end_date: Present
+    current_job: true
+    description: 'Developed and maintained web applications using modern technologies.
+      
+      Built scalable backend systems and APIs.
+      
+      Collaborated with cross-functional teams to deliver high-quality software.
+      
+      Implemented automated testing and CI/CD pipelines.
+      
+      '
+  - title: Junior Developer
+    company: Previous Company
+    location: Previous City, State
+    start_date: 06/2020
+    end_date: 12/2021
+    current_job: false
+    description: 'Worked on frontend development using React and JavaScript.
+      
+      Participated in code reviews and agile development processes.
+      
+      Contributed to open-source projects and internal tools.
+      
+      '
+  education:
+  - school: Your University
+    degree: Bachelor of Science
+    field: Computer Science
+    start_year: '2016'
+    end_year: '2020'
+    gpa: '3.8'
+    achievements: 'Relevant Coursework: Data Structures, Algorithms, Software Engineering
+      
+      Dean''s List, Computer Science Honor Society
+      
+      '
+  skills:
+    technical_skills:
+    - Programming Languages (Python, JavaScript, Java)
+    - Web Development (React, Node.js, HTML/CSS)
+    - Databases (SQL, MongoDB)
+    - Cloud Platforms (AWS, GCP)
+    - DevOps Tools (Docker, Kubernetes)
+    - Version Control (Git)
+    soft_skills:
+    - Problem Solving
+    - Team Collaboration
+    - Communication
+    - Project Management
+    certifications:
+    - AWS Certified Developer
+    - Google Cloud Professional
+    languages:
+    - English (Native)
+    - Spanish (Conversational)
+  preferences:
+    salary_min: 70000
+    notice_period: 2 weeks
+    remote_preference: Remote Preferred
+    willing_to_relocate: 'No'
+    travel_willingness: 25%
+    start_date: 2 weeks notice
+    cover_letter_template: ''
+  last_updated: '2024-01-01T00:00:00.000000+00:00'
+  completion_status: 1.0
+preferences:
+  work_modes:
+  - Remote
+  - Hybrid
+  locations:
+  - Remote
+  - Your City, State
+  roles:
+  - Software Engineer
+  - Full Stack Developer
+  - Backend Developer
+  - Frontend Developer
+  keywords_required:
+  - Python
+  - JavaScript
+  - React
+  keywords_nice:
+  - Node.js
+  - AWS
+  - Docker
+  - TypeScript
+  - GraphQL
+  max_apply_batch: 5
+  apply_threshold: 1.0
+  mode_keywords:
+    remote:
+    - remote
+    - work from home
+    - distributed
+    hybrid:
+    - hybrid
+    onsite:
+    - on site
+    - onsite
+    - in-person
+    - on-site
+  keywords_exclude:
+  - TS/SCI
+  - Top Secret
+  role_synonyms:
+    Software Engineer:
+    - Software Developer
+    - Application Developer
+    - Full Stack Developer
+ai:
+  provider: ollama
+  model: llama3:latest
+  openai_api_key_env: OPENAI_API_KEY
+docs:
+  output_dir: data/docs
+  resume_current: data/resume/your_resume.pdf
+apply:
+  whitelist_domains:
+  - boards.greenhouse.io
+  - jobs.lever.co
+  - jobs.ashbyhq.com
+  - apply.workable.com
+  - myworkdayjobs.com
+  - workdayjobs.com
+  - smartrecruiters.com
+  - icims.com
+  - bamboohr.com
+  - recruitee.com
+  - jobvite.com
+  - successfactors.com
+  - oraclecloud.com
+  - taleo.net
+  - eightfold.ai
+  pause_before_submit: true
+  keep_login_state_path: data/state/chromium_state.json
+inbox:
+  enabled: true
+  provider: gmail_api
+  days_back: 14
+  from_filters:
+  - donotreply@match.indeed.com
+  - jobalerts-noreply@linkedin.com
+  subject_filters:
+  - job alert
+  - jobs for you
+  - new jobs
+  - matching jobs
+discovery:
+  sources_enabled:
+  - jsonld
+  - sitemaps
+  - greenhouse
+  - ashby
+  - rss
+  - lever
+  - workable
+  - google_cse
+  use_google_cse: true
+  google_cse_cx_env: GOOGLE_CSE_CX
+  google_cse_key_env: GOOGLE_CSE_API_KEY
+  use_usajobs_api: false
+  max_results_total: 300
+  per_host_cap: 60
+  min_result_goal: 80
+  days_back: 45
+  cse_daily_cap: 120
+  cse_cooldown_until_midnight: true
+  cse_queries_per_run: 20
+  cse_pages_per_query: 2
+  cse_cache_days: 7

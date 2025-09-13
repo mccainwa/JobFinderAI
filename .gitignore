@@ -1,0 +1,105 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Personal Configuration - DO NOT COMMIT
+config.yaml
+
+# Personal Data Directories
+data/resume/
+data/docs/
+data/logs/
+data/state/
+data/creds/
+
+# Application specific
+data/db.sqlite*
+data/logs/*.log
+data/state/*.json
+data/creds/*.json
+*.log
+*.sqlite
+*.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Sensitive data
+.env.local
+.env.production
+config_local.yaml
+secrets.yaml
+
+# Personal documents and screenshots
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.docx
+*.doc
+
+# API Keys and Secrets
+*secret*
+*key*
+*token*
+*credentials*
+
+# Chrome/Browser data
+chromium_state.json
+browser_state/
+
+# Demo and test data
+demo_reports/
+test_results/
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
