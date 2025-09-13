@@ -301,7 +301,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Built with [Streamlit](https://streamlit.io/) for the web interface
 - Powered by [Selenium](https://selenium.dev/) and [undetected-chromedriver](https://github.com/ultrafunkamsterdam/undetected-chromedriver) for web automation
 - Uses [OpenAI](https://openai.com/) for AI-powered features
-
----
-
-**🎯 Ready to revolutionize your job search? Get started with JobFinderAI today!**
